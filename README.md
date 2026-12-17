@@ -162,6 +162,11 @@ processing power. Achieving CD-quality (44.1kHz/16-bit) or better audio while ma
 latency and stable playback requires careful optimization and may not be feasible on all hardware
 platforms.
 
+## Implementation
+
+- [ESP32 device implementation](https://github.com/Igor-Goncharenko/wifi-headphones-device)
+- [Daemon built in C](https://github.com/Igor-Goncharenko/wifi-headphones-daemon)
+
 ## License
 
 This project is licensed under the GPLv3 License - see the [LICENSE](LICENSE) file for details.
